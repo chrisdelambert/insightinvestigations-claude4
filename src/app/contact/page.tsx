@@ -60,6 +60,9 @@ export default function Contact() {
       }
 
       setStatus('success')
+      window.gtag?.('event', 'conversion', {
+        send_to: 'AW-18049053259/x_39CJzCos8cEMvkup5D',
+      })
       setFormData({
         name: '',
         email: '',
