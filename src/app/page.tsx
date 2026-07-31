@@ -154,7 +154,7 @@ export default function Home() {
                 Start Your Investigation
               </Link>
               <Link 
-                href="/services" 
+                href="/#services"
                 className="text-lg font-semibold leading-6 text-secondary hover:text-foreground transition-colors duration-200 flex items-center"
               >
                 View Our Services 
@@ -187,7 +187,7 @@ export default function Home() {
       </div>
 
       {/* Services section */}
-      <div className="relative w-full pt-12 pb-24">
+      <div id="services" className="relative w-full pt-12 pb-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <motion.div 
             ref={servicesRef}

@@ -141,7 +141,7 @@ export default function About() {
                 Get in touch
               </Link>
               <Link
-                href="/services"
+                href="/#services"
                 className="text-sm font-semibold leading-6 text-primary"
               >
                 View our services <span aria-hidden="true">→</span>

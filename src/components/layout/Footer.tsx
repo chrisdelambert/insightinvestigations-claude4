@@ -4,19 +4,19 @@ import Link from 'next/link'
 const navigation = {
   main: [
     { name: 'Home', href: '/' },
-    { name: 'Services', href: '/services' },
+    { name: 'Services', href: '/#services' },
     { name: 'About', href: '/about' },
     { name: 'Blog', href: '/blog' },
     { name: 'Contact', href: '/contact' },
     { name: 'FAQ', href: '/faq' },
   ],
   services: [
-    { name: 'Surveillance & Monitoring', href: '/services#surveillance' },
-    { name: 'Cheating Partner Investigations', href: '/services#cheating-partner' },
-    { name: 'School Zoning Checks', href: '/services#school-zoning' },
-    { name: 'Background Checks', href: '/services#background-checks' },
-    { name: 'Stalker & Harassment Investigations', href: '/services#stalker-harassment' },
-    { name: 'Finding People', href: '/services#finding-people' },
+    { name: 'Surveillance & Monitoring', href: '/services/surveillance' },
+    { name: 'Cheating Partner Investigations', href: '/services/cheating-partner' },
+    { name: 'School Zoning Checks', href: '/services/school-zoning' },
+    { name: 'Background Checks', href: '/services/background-checks' },
+    { name: 'Stalker & Harassment Investigations', href: '/services/stalker-harassment' },
+    { name: 'Finding People', href: '/services/finding-people' },
   ],
 }
 
