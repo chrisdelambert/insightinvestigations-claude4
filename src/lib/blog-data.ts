@@ -13,6 +13,18 @@ export interface BlogPostMeta {
 
 export const blogPostsMeta: BlogPostMeta[] = [
   {
+    id: 6,
+    slug: 'finding-her-father',
+    title: 'Finding Her Father',
+    subtitle: 'Some Questions Never Truly Disappear',
+    excerpt: 'She had never met her biological father. She knew his name, or at least the name he had once used, and over the years she had collected fragments of information about him. But fragments are not answers. Eventually, she reached a point where living with the uncertainty felt harder than facing whatever answer she might find.',
+    date: '2026-09-02',
+    readTime: '5 min read',
+    image: '/images/Finding Her Father.png',
+    category: 'Investigations',
+    keywords: ['finding people', 'missing parent', 'family tracing', 'find biological father', 'people tracing', 'family reunification', 'private investigator', 'Christchurch', 'Canterbury', 'New Zealand'],
+  },
+  {
     id: 5,
     slug: 'the-boardroom',
     title: 'The Boardroom',

@@ -8,6 +8,17 @@ import { CalendarDaysIcon, ArrowRightIcon } from '@heroicons/react/24/outline'
 
 const blogPosts = [
   {
+    id: 6,
+    slug: 'finding-her-father',
+    title: 'Finding Her Father',
+    subtitle: 'Some Questions Never Truly Disappear',
+    excerpt: 'She had never met her biological father. She knew his name, or at least the name he had once used, and over the years she had collected fragments of information about him. But fragments are not answers. Eventually, she reached a point where living with the uncertainty felt harder than facing whatever answer she might find.',
+    date: '2026-09-02',
+    readTime: '5 min read',
+    image: '/images/Finding Her Father.png',
+    category: 'Investigations'
+  },
+  {
     id: 5,
     slug: 'the-boardroom',
     title: 'The Boardroom',

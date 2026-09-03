@@ -21,6 +21,8 @@ module.exports = {
     await config.transform(config, '/contact'),
     await config.transform(config, '/faq'),
     await config.transform(config, '/blog'),
+    await config.transform(config, '/blog/finding-her-father'),
+    await config.transform(config, '/blog/the-boardroom'),
     await config.transform(config, '/blog/watching-chloe'),
     await config.transform(config, '/blog/reconnecting-the-missing-pieces'),
     await config.transform(config, '/blog/bug-sweeping-protecting-your-privacy'),

@@ -15,6 +15,138 @@ import { BlogPostSchema } from '../../../components/structured-data/BlogPostSche
 import { getBlogPostMeta } from '../../../lib/blog-data'
 
 const blogPosts = {
+  'finding-her-father': {
+    id: 6,
+    slug: 'finding-her-father',
+    title: 'Finding Her Father',
+    subtitle: 'Some Questions Never Truly Disappear',
+    date: '2026-09-02',
+    readTime: '5 min read',
+    image: '/images/Finding Her Father.png',
+    category: 'Investigations',
+    serviceLink: '/services/finding-people',
+    content: `
+Some questions follow us through life.
+
+They sit quietly in the background for years, occasionally resurfacing in unexpected moments, refusing to be completely forgotten.
+
+For one woman, that question was simple:
+
+Who was her father, and what had become of him?
+
+She had never met her biological father. She knew his name, or at least the name he had once used, and over the years she had collected fragments of information about him. There were stories from family members, places he may have lived, and people who may have known him.
+
+But fragments are not answers.
+
+She didn't know where he was, whether he was alive, or whether he had ever wondered about the daughter he had never met.
+
+Like many people searching for a missing parent, she carried questions that had remained unanswered for decades.
+
+***Did he ever think about me?***
+
+***Would he want to know me?***
+
+***If I found him, what would I say?***
+
+And perhaps the most difficult question of all:
+
+***Had too much time already passed?***
+
+Eventually, she reached a point where living with the uncertainty felt harder than facing whatever answer she might find.
+
+She decided it was time to stop wondering.
+
+## Following a Fading Trail
+
+Finding someone after many years is rarely straightforward.
+
+People move. Relationships change. Records become outdated. Online searches often produce dozens of people with the same name, each leading nowhere.
+
+The search began with very little to work with. An old name. Historical ties to Christchurch - a handful of possible associates.
+
+On their own, the clues seemed insignificant.
+
+Together, they began to tell a story.
+
+Each discovery led to another. Historical addresses revealed connections. Those connections helped separate the right person from others who shared the same name. Old records, family links, and carefully verified information gradually transformed uncertainty into confidence.
+
+Piece by piece, the trail came into focus.
+
+Then came the breakthrough.
+
+The person she had spent a lifetime wondering about had finally been found.
+
+Her father was alive.
+
+And he was living in a rest home.
+
+After decades of unanswered questions, the search had arrived at a place neither of us expected.
+
+## When a Search Becomes Personal
+
+There is often a moment in an investigation when the work stops being about records, databases, and research.
+
+This was one of those moments.
+
+The man we had found was no longer simply a name on paper. He was a real person, living out the later years of his life.
+
+For the first time, the possibility of contact became real.
+
+The discovery brought relief, but it also highlighted something else: time matters.
+
+Had the search been delayed for another year, would the opportunity still have existed?
+
+No one could say.
+
+What was clear, however, was that she now had something she had never had before:
+
+A chance.
+
+Some investigations provide answers.
+
+Others provide opportunities.
+
+This one provided both.
+
+## Opening the Door, Not Forcing It
+
+Family tracing investigations require care, sensitivity, and respect for everyone involved.
+
+The goal was never to force a reunion or intrude on someone's life. Instead, it was to create an opportunity for contact while respecting her father's privacy and right to choose how he wished to respond.
+
+A message could be passed on.
+
+Her contact details could be shared.
+
+The door could be opened.
+
+What happened after that would remain entirely his decision.
+
+Finding him could never return the years they had lost. It could not answer every question or guarantee the reunion she may have hoped for.
+
+But it gave her something invaluable:
+
+The opportunity to reach out while that opportunity still existed.
+
+And sometimes, that is the most important outcome an investigation can deliver.
+
+The chance to say:
+
+"I found you."
+
+Before it's too late.
+
+---
+
+## Looking for Someone Important?
+
+If you have spent years wondering about someone, you don't have to continue the search alone.
+
+Insight Investigations conducts lawful, discreet [people-tracing enquiries](/services/finding-people) throughout Christchurch, Canterbury, and across New Zealand. We handle every case with professionalism, compassion, and respect for the privacy and choices of everyone involved.
+
+Contact [Insight Investigations](/contact) today for a free and confidential discussion about how we can help.
+    `
+  },
   'the-boardroom': {
     id: 5,
     slug: 'the-boardroom',

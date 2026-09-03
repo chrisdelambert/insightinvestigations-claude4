@@ -138,7 +138,7 @@ export default function Home() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.7 }}
             >
-              Licensed Christchurch private investigators specialising in bug sweeping, finding people, cheating partners,  and family law investigations-discreet private investigations throughout Canterbury and the South Island.
+              Licensed Christchurch private investigators specialising in bug sweeping, finding people, cheating partner investigations, and more. Discreet private investigations throughout Canterbury and the South Island. We are Christchurch&apos;s investigation experts.
             </motion.p>
             
             <motion.div
@@ -201,7 +201,7 @@ export default function Home() {
               Professional Investigation Services
             </p>
             <p className="mt-6 text-xl leading-8 text-secondary">
-              We specialise in bug sweeping, finding people, cheating partner investigations, and family law investigations throughout Christchurch and the South Island.
+              We specialise in bug sweeping, finding people and cheating partner investigations throughout Christchurch and the South Island.
             </p>
           </motion.div>
           
@@ -318,7 +318,7 @@ export default function Home() {
               What Sets Us Apart
             </p>
             <p className="mt-6 text-xl leading-8 text-gray-300">
-              We specialise in bug sweeping, finding people, cheating partner investigations, and family law investigations throughout Christchurch and the South Island.
+              We specialise in bug sweeping, finding people and cheating partner investigations throughout Christchurch and the South Island.
             </p>
           </motion.div>
 
