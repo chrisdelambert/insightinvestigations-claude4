@@ -101,7 +101,7 @@ export function generateMetadata({
 // Predefined metadata for common pages
 export const homeMetadata = generateMetadata({
   title: 'Private Investigator Christchurch | Bug Sweeping, Finding People & Investigations',
-  description: 'Licensed Christchurch private investigators specialising in bug sweeping, finding people, cheating partner investigations, and more. Discreet private investigations throughout Canterbury and the South Island. We are Christchurch\'s investigation experts.',
+  description: 'Licensed Christchurch private investigators specialising in insurance fraud investigations, bug sweeping, finding people, cheating partner investigations, and more. Discreet private investigations throughout Canterbury and the South Island. We are Christchurch\'s investigation experts.',
   path: '/',
 })
 

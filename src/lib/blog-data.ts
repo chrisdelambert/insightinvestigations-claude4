@@ -13,6 +13,18 @@ export interface BlogPostMeta {
 
 export const blogPostsMeta: BlogPostMeta[] = [
   {
+    id: 7,
+    slug: 'the-last-address-you-had',
+    title: 'The Last Address You Had',
+    subtitle: 'What a private investigator can do when you\'ve lost touch and the trail has gone cold.',
+    excerpt: 'An old address, a former workplace or an uncertain name might be enough to start a search. Christchurch private investigator Luke Valentine explains how he follows those leads and what happens if he finds the person you’re looking for.',
+    date: '2026-12-04',
+    readTime: '3 min read',
+    image: '/images/Holding the Last Address.png',
+    category: 'Investigations',
+    keywords: ['finding people', 'tracing people', 'locate a person', 'lost contact', 'old address', 'people tracing', 'private investigator', 'Christchurch', 'New Zealand'],
+  },
+  {
     id: 6,
     slug: 'finding-her-father',
     title: 'Finding Her Father',

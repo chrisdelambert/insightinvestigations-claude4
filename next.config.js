@@ -14,6 +14,15 @@ const nextConfig = {
   compiler: {
     removeConsole: process.env.NODE_ENV === 'production',
   },
+  async redirects() {
+    return [
+      {
+        source: '/privacy-certification/:path*',
+        destination: '/services/bug-sweeping',
+        permanent: false,
+      },
+    ]
+  },
   async headers() {
     return [
       {

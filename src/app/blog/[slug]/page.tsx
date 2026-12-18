@@ -15,6 +15,83 @@ import { BlogPostSchema } from '../../../components/structured-data/BlogPostSche
 import { getBlogPostMeta } from '../../../lib/blog-data'
 
 const blogPosts = {
+  'the-last-address-you-had': {
+    id: 7,
+    slug: 'the-last-address-you-had',
+    title: 'The Last Address You Had',
+    subtitle: 'What a private investigator can do when you\'ve lost touch and the trail has gone cold.',
+    date: '2026-12-04',
+    readTime: '3 min read',
+    image: '/images/Holding the Last Address.png',
+    category: 'Investigations',
+    serviceLink: '/services/finding-people',
+    content: `
+You type their name into Google.
+
+One result looks promising, until you realise the person lives in another country. Another profile has a photo that might be them, but it hasn't been updated in years. Social media leads nowhere. Public records turn up more questions than answers.
+
+Then you come across an old address in your emails.
+
+Could that help?
+
+In many cases, yes.
+
+## What an old address can tell you
+
+An address from twenty years ago probably won't tell me where someone lives today. What it can do is help identify the right person among several people with the same name.
+
+The same applies to a former workplace, a maiden name, an old phone number, or even a town you remember them moving to. Individually, these details may seem insignificant. Together, they can create a picture that points the investigation in the right direction.
+
+My job is to start with what you know and carefully compare it against available records, publicly accessible information, and other legitimate sources. Where appropriate, I may make discreet enquiries to follow up a lead.
+
+The goal isn't simply to find someone with the right name. It's to be confident I've found the right person.
+
+For example, you might remember they worked for a particular company in Christchurch around 2005. A search result with the correct name and city is a useful starting point. If the employment history and other details line up, that lead becomes stronger. If the timeline doesn't fit, I can rule it out and continue searching.
+
+That level of verification matters. Reaching out to the wrong person can be uncomfortable for everyone involved, especially when the reason for contact is personal or sensitive.
+
+## What happens if I find them?
+
+That depends on why you're looking.
+
+If you're hoping to reconnect with a family member, old friend, or former colleague, I may be able to pass on a message and your contact details. That allows them to decide whether they'd like to make contact.
+
+If the search relates to a legal matter, an estate, a debt, or another formal issue, we'll discuss your objectives and what information can be appropriately provided.
+
+Every situation is different, and privacy considerations are always important.
+
+## What to bring to the first conversation
+
+Many people delay getting help because they think they don't have enough information.
+
+In reality, a successful search often starts with only a handful of details.
+
+Tell me what you're certain about and what you're less sure about. An approximate year, a former suburb, or an old workplace can all provide useful starting points.
+
+Think back to the last time you were in contact:
+
+• Where were they living?
+• Where were they working?
+• Did they use another surname or nickname?
+• Do you have an old email, letter, photograph, or address?
+
+Even small details can help narrow the search.
+
+If you've already followed a few leads yourself, let me know where they took you. That helps me avoid retracing the same steps and gives me a clearer idea of where the search might go next.
+
+Most importantly, I'll explain what's realistic based on the information available before you decide whether to proceed.
+
+## Looking for someone?
+
+I'm Luke Valentine, a licensed private investigator based in Christchurch. Through Insight Investigations, I help people trace family members, old friends, witnesses, and other individuals throughout New Zealand.
+
+If you've reached the point where you're seeing the same search results over and over again, it may be time for a different approach.
+
+Tell me who you're looking for, when you last had contact, and what you've already tried.
+
+[Get in touch](/contact) for a free, confidential conversation.
+    `
+  },
   'finding-her-father': {
     id: 6,
     slug: 'finding-her-father',

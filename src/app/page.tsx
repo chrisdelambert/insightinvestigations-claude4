@@ -138,7 +138,7 @@ export default function Home() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.7 }}
             >
-              Licensed Christchurch private investigators specialising in bug sweeping, finding people, cheating partner investigations, and more. Discreet private investigations throughout Canterbury and the South Island. We are Christchurch&apos;s investigation experts.
+              Licensed Christchurch private investigators specialising in insurance fraud investigations, bug sweeping, finding people, cheating partner investigations, and more. Discreet private investigations throughout Canterbury and the South Island. We are Christchurch&apos;s investigation experts.
             </motion.p>
             
             <motion.div
